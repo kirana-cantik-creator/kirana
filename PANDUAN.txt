@@ -1,0 +1,6 @@
+KIRANA KALKULATOR v03 - paket siap unggah
+
+Isi: index.html, manifest.json, sw.js, icon-192.png, icon-512.png
+Unggah semua file ini ke hosting statis (Netlify Drop, GitHub Pages, Cloudflare Pages).
+Lalu buka alamatnya di Chrome HP > menu titik tiga > Instal aplikasi.
+Update: ganti file index.html di hosting (dan ubah angka kirana-v03 di sw.js jadi versi baru).
